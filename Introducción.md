@@ -1,1 +1,0 @@
-El proyecto consiste en un chat creado a partir de la utilización de sockets, los cuales permiten crear un sistema cliente y servidor-cliente, donde el cliente o el servidor como cliente envía por el chat tres valores con los cuales el receptor, gracias a un método, calcula un monto y lo devuelve el resultado.
